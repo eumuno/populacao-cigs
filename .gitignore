@@ -1,0 +1,26 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e arquivos temporários
+*~
+~$*
+.~lock.*
+*.swp
+.vscode/
+.idea/
+
+# DADOS PESSOAIS: os relatórios originais têm uma linha por pessoa (com identificador,
+# sexo, cor/raça e outras informações) e NUNCA devem ser enviados ao repositório.
+*.xls
+*.xlsx
+*.ods
+*.csv
+*.zip
+RELATORIO*/
+RELATÓRIO*/
+relatorio*/
+
+# Pasta para rascunhos e arquivos de trabalho locais
+privado/
